@@ -1,0 +1,58 @@
+.work-sans-regular {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+/* header styles */
+.header {
+    max-width: 1440px;
+}
+/* navbar styles */
+.navbar {
+    border: 3px dashed #FF42A5;
+    display: flex;
+    justify-content: space-between;
+}
+.nav-logo {
+    border: 2px dashed darkseagreen;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    line-height: 100%;
+}
+.nav-logo h3 {
+    font-size: 45px;
+}
+.nav-logo h3 span {
+    color: #FF42A5;
+}
+.nav-list {
+    border: 2px dashed darksalmon;
+}
+.nav-list ul {
+    display: flex;
+    gap: 32px;
+}
+.nav-list ul li {
+    list-style: none;
+}
+.nav-list ul li a {
+    text-decoration: none;
+    color: rgba(60, 53, 79, 1);
+    font-weight: 500;
+    font-size: 18px;
+}
+.nav-list ul li button {
+    background-color: rgba(11, 2, 35, 0.1);
+    color: rgba(60, 53, 79, 1);
+    font-weight: 500;
+    font-size: 18px;
+    border-radius: 8px;
+    padding: 18px 24px;
+    border: none;
+}
+.youtube-icon {
+    color: rgba(246, 28, 13, 1);
+    margin: 0 16px 0 24px;
+}
