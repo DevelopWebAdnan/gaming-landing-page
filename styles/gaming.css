@@ -10,12 +10,15 @@
 }
 /* navbar styles */
 .navbar {
-    border: 3px dashed #FF42A5;
+    /* border: 3px dashed #FF42A5; */
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.05);
+    /* margin-bottom: 19px; */
 }
 .nav-logo {
-    border: 2px dashed darkseagreen;
+    /* border: 2px dashed darkseagreen; */
     display: flex;
     align-items: center;
     gap: 20px;
@@ -27,12 +30,11 @@
 .nav-logo h3 span {
     color: #FF42A5;
 }
-.nav-list {
-    border: 2px dashed darksalmon;
-}
+/* .nav-list {border: 2px dashed darksalmon;} */
 .nav-list ul {
     display: flex;
     gap: 32px;
+    align-items: center;
 }
 .nav-list ul li {
     list-style: none;
@@ -51,8 +53,81 @@
     border-radius: 8px;
     padding: 18px 24px;
     border: none;
+    font-family: inherit;
 }
 .youtube-icon {
     color: rgba(246, 28, 13, 1);
     margin: 0 16px 0 24px;
+}
+/* banner section styles */
+.banner {
+    /* border: 3px dashed #FF42A5; */
+    display: flex;
+    background-image: url('../resources/Group 14.png');
+    /* background-position: ; */
+    background-repeat: no-repeat;
+    gap: 68px;
+}
+.text-content {
+    border: 3px dashed springgreen;
+    width: 50%;    
+}
+.text-content h2 {
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 100%;
+    color: rgba(11, 2, 35, 1);
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+}
+.text-content h1 {
+    font-size: 95px;
+    font-weight: 800;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    background-image: linear-gradient(rgba(249, 72, 178, 1), rgba(135, 88, 241, 1));
+    text-transform: uppercase;
+    text-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+.features {
+    border: 2px solid steelblue;
+    margin-bottom: 40px;
+}
+.features li {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: lowercase;
+    color: rgba(83, 76, 100, 1);
+    margin-top: 16px;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.banner .button {
+    border-radius: 48px;
+    padding: 21px 40px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 1);
+    border: none;
+}
+.banner .button.sign-in {
+    background-color: rgba(255, 66, 165, 1);
+    margin-right: 10px;
+}
+.banner .button.go-rogue {
+    background-color: rgba(78, 197, 247, 1);
+}
+.image-content {
+    border: 2px dashed darksalmon;
+    width: 50%;
 }
