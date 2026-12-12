@@ -1,0 +1,38 @@
+@media screen and (max-width: 576px) {
+    .navbar {
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center; */
+    box-shadow: none;
+    flex-direction: column;
+    margin-bottom: 50px;
+}
+.nav-list ul {
+    /* display: flex;
+    gap: 32px;
+    align-items: center; */
+    flex-direction: column;
+    /* justify-content: center; */
+}
+.banner {
+    /* display: flex;
+    background-image: url('../resources/Group 14.png'); */
+    /* background-repeat: no-repeat; */
+    gap: 24px;
+    /* align-items: center;
+    justify-content: space-between; */
+    flex-direction: column-reverse;
+}
+.text-content-wrapper {
+    /* border: 3px dashed springgreen; */
+    width: 100%;
+    /* background-image: url('../resources/Group 14.png');
+    display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+.image-content {
+    /* border: 2px dashed darksalmon; */
+    width: 100%;
+}
+}
