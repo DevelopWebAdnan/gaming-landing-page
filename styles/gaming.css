@@ -4,10 +4,14 @@
   font-weight: 400;
   font-style: normal;
 }
-/* header styles */
-.header {
-    max-width: 1440px;
+/* shared styles */
+/* main section { */
+section {
+    max-width: 1442px;
+    margin: 0 auto;
 }
+/* header styles */
+.header {max-width: 1440px;}
 /* navbar styles */
 .navbar {
     /* border: 3px dashed #FF42A5; */
@@ -16,6 +20,8 @@
     align-items: center;
     box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.05);
     /* margin-bottom: 19px; */
+    max-width: 1440px;
+    margin: 0 auto;
 }
 .nav-logo {
     /* border: 2px dashed darkseagreen; */
@@ -69,20 +75,24 @@
     gap: 68px;
     /* align-items: center; */
     justify-content: space-between;
+    /* height: 700px; */
 }
 .text-content-wrapper {
-    border: 3px dashed springgreen;
-    width: 50%;
+    /* border: 3px dashed springgreen; */
+    /* width: 50%; */
+    /* max-width: 901px; */
+    width: 901px;
     background-image: url('../resources/Group 14.png');
     display: flex;
     justify-content: center;
     align-items: center;
-    background-position: center;
-    background-size: contain;
+    background-position: right;
+    background-size: cover;
     background-repeat: no-repeat;
+    height: 700px;
 }
 .text-content {
-    border: 2px dashed grey;
+    /* border: 2px dashed grey; */
     /* width: 50%; */
     position: relative;
     /* text-align: center; */
@@ -92,7 +102,7 @@
     /* display: flex; */
     /* flex-direction: column; */
 }
-.text-content h2 {
+.text-content .sub-title {
     font-size: 48px;
     font-weight: 600;
     line-height: 100%;
@@ -104,7 +114,7 @@
 }
 /* .text-content h1 { */
 /* .text-content .goat { */
-.goat {
+.title {
     font-size: 95px;
     font-weight: 800;
     line-height: 100%;
@@ -153,6 +163,9 @@
 /* .features-list li p {
     text-align: center;    
 } */
+.features-list li span {
+    color: #FF42A5;
+}
 .button-container {
     display: flex;
 }
@@ -174,10 +187,36 @@
 .banner .button.go-rogue {
     background-color: rgba(78, 197, 247, 1);
 }
-.image-content {
+.img-content {
     /* border: 2px dashed darksalmon; */
-    width: 50%;
+    /* width: 50%; */
+    max-width: 720px;
+    /* width: 720px; */
 }
-.image-content img {
+.img-content img {
     width: 100%;
 }
+/* main section styles */
+/* gamer section styles */
+.gamer {
+    border: 3px dashed #FF42A5;
+}
+.img-content {
+    border: 2px dashed darksalmon;
+}
+.text-content {
+    border: 2px dashed grey;
+}
+.title {
+
+}
+.description {
+
+}
+.button {
+
+}
+.sub-description {
+
+}
+.sub-title {}

@@ -31,8 +31,9 @@
     justify-content: center;
     align-items: center; */
 }
-.image-content {
+.img-content {
     /* border: 2px dashed darksalmon; */
     width: 100%;
+    max-width: 711px;
 }
 }
