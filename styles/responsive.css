@@ -1,4 +1,5 @@
-@media screen and (max-width: 576px) {
+/* @media screen and (max-width: 576px) { */
+@media screen and (max-width: 1211px) {
     .navbar {
     /* display: flex;
     justify-content: space-between;
@@ -31,9 +32,32 @@
     justify-content: center;
     align-items: center; */
 }
-.img-content {
+.banner .img-content {
     /* border: 2px dashed darksalmon; */
     width: 100%;
     max-width: 711px;
+    margin: 0 auto;
+}
+.gamer {
+    /* border: 3px dashed #FF42A5;
+    display: flex; */
+    gap: 61px;
+    /* align-items: center;
+    justify-content: space-between; */
+    flex-direction: column;
+}
+.gamer .img-content {
+    /* border: 2px dashed darksalmon; */
+    width: 100%;
+    max-width: 868px;
+}
+.gamer .text-content {
+    /* border: 2px dashed grey; */
+    text-align: center;
+    width: 100%;
+    max-width: 520px;
+}
+.gamer .button {
+    margin-bottom: 60px;
 }
 }

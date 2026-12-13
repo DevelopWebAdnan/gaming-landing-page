@@ -5,10 +5,36 @@
   font-style: normal;
 }
 /* shared styles */
-/* main section { */
 section {
     max-width: 1442px;
     margin: 0 auto;
+}
+main section {
+    margin-bottom: 120px;
+}
+.title {
+    line-height: 100%;
+    letter-spacing: 0%;
+    background-image: linear-gradient(rgba(249, 72, 178, 1), rgba(135, 88, 241, 1));
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 24px;
+}
+.sub-title {
+    margin: 0;
+}
+.button {
+    border-radius: 48px;
+    padding: 21px 40px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 1);
+    border: none;
+    background-color: rgba(255, 66, 165, 1);
 }
 /* header styles */
 .header {max-width: 1440px;}
@@ -91,7 +117,7 @@ section {
     background-repeat: no-repeat;
     height: 700px;
 }
-.text-content {
+.banner .text-content {
     /* border: 2px dashed grey; */
     /* width: 50%; */
     position: relative;
@@ -102,7 +128,7 @@ section {
     /* display: flex; */
     /* flex-direction: column; */
 }
-.text-content .sub-title {
+.banner .text-content .sub-title {
     font-size: 48px;
     font-weight: 600;
     line-height: 100%;
@@ -110,11 +136,11 @@ section {
     letter-spacing: 0%;
     /* text-align: center; */
     text-transform: uppercase;
-    margin: 0;
+    /* margin: 0; */
 }
 /* .text-content h1 { */
 /* .text-content .goat { */
-.title {
+.banner .title {
     font-size: 95px;
     font-weight: 800;
     line-height: 100%;
@@ -125,16 +151,16 @@ section {
     text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
     background-clip: text;
     color: transparent;
-    margin: 4px 0 24px 0;
+    margin-top: 4px;
 }
-.overlay {
+.banner .overlay {
     position: absolute;
     top: 11%;
     text-shadow: none;
     /* left: 23%; */
 }
 .features-list {
-    border: 2px solid steelblue;
+    /* border: 2px solid steelblue; */
     /* margin-bottom: 40px; */
     margin: 0 auto 40px;
     /* margin: 0; */
@@ -169,25 +195,14 @@ section {
 .button-container {
     display: flex;
 }
-.banner .button {
-    border-radius: 48px;
-    padding: 21px 40px;
-    font-size: 20px;
-    font-weight: 600;
-    line-height: 100%;
-    letter-spacing: 0%;
-    text-transform: uppercase;
-    color: rgba(255, 255, 255, 1);
-    border: none;
-}
 .banner .button.sign-in {
-    background-color: rgba(255, 66, 165, 1);
+    /* background-color: rgba(255, 66, 165, 1); */
     margin-right: 10px;
 }
 .banner .button.go-rogue {
     background-color: rgba(78, 197, 247, 1);
 }
-.img-content {
+.banner .img-content {
     /* border: 2px dashed darksalmon; */
     /* width: 50%; */
     max-width: 720px;
@@ -200,23 +215,49 @@ section {
 /* gamer section styles */
 .gamer {
     border: 3px dashed #FF42A5;
+    display: flex;
+    gap: 52px;
+    align-items: center;
+    justify-content: space-between;
 }
-.img-content {
+.gamer .img-content {
     border: 2px dashed darksalmon;
+    width: 868px;
 }
-.text-content {
+.gamer .text-content {
     border: 2px dashed grey;
+    text-align: right;
+    /* width: fit-content; */
+    width: calc(100% - 868px - 52px);
 }
-.title {
-
+.gamer .title {
+    border: 2px solid steelblue;
+    font-size: 48px;
+    text-shadow: none;
+    /* text-align: right; */
 }
 .description {
-
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    /* text-align: right; */
+    color: rgba(83, 76, 100, 1);
+    margin-bottom: 32px;
 }
-.button {
-
+.gamer .button {
+    margin-bottom: 24px;
+}
+.sub-description, .sub-title {
+    letter-spacing: 0%;
+    color: rgba(83, 76, 100, 1);
 }
 .sub-description {
-
+    font-size: 24px;
+    line-height: 45px;
+    font-weight: 500;
+    margin: 0;
 }
-.sub-title {}
+.sub-title {
+    font-size: 32px;
+    line-height: 45px;
+}
