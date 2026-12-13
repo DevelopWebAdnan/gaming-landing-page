@@ -5,6 +5,11 @@
   font-style: normal;
 }
 /* shared styles */
+body {
+    color: rgba(83, 76, 100, 1);
+    letter-spacing: 0%;
+    /* line-height: 100%; */
+}
 section {
     max-width: 1442px;
     margin: 0 auto;
@@ -13,8 +18,8 @@ main section {
     margin-bottom: 120px;
 }
 .title {
-    line-height: 100%;
-    letter-spacing: 0%;
+    /* line-height: 100%; */
+    /* letter-spacing: 0%; */
     background-image: linear-gradient(rgba(249, 72, 178, 1), rgba(135, 88, 241, 1));
     /* text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25); */
     background-clip: text;
@@ -28,8 +33,8 @@ main section {
 .description {
     font-size: 18px;
     line-height: 30px;
-    letter-spacing: 0%;
-    color: rgba(83, 76, 100, 1);
+    /* letter-spacing: 0%; */
+    /* color: rgba(83, 76, 100, 1); */
     margin-bottom: 32px;
 }
 .button {
@@ -38,12 +43,16 @@ main section {
     font-size: 20px;
     font-weight: 600;
     line-height: 100%;
-    letter-spacing: 0%;
+    /* letter-spacing: 0%; */
     text-transform: uppercase;
     color: rgba(255, 255, 255, 1);
     border: none;
     background-color: rgba(255, 66, 165, 1);
 }
+.img-content img {
+    width: 100%;
+}
+
 /* header styles */
 .header {max-width: 1440px;}
 /* navbar styles */
@@ -141,7 +150,7 @@ main section {
     font-weight: 600;
     line-height: 100%;
     color: rgba(11, 2, 35, 1);
-    letter-spacing: 0%;
+    /* letter-spacing: 0%; */
     /* text-align: center; */
     text-transform: uppercase;
     /* margin: 0; */
@@ -152,7 +161,7 @@ main section {
     font-size: 95px;
     font-weight: 800;
     line-height: 100%;
-    letter-spacing: 0%;
+    /* letter-spacing: 0%; */
     /* text-align: center; */
     background-image: linear-gradient(rgba(249, 72, 178, 1), rgba(135, 88, 241, 1));
     text-transform: uppercase;
@@ -180,11 +189,11 @@ main section {
     font-size: 20px;
     font-weight: 500;
     line-height: 100%;
-    letter-spacing: 0%;
+    /* letter-spacing: 0%; */
     /* text-align: center; */
     /* justify-content: start; */
     text-transform: lowercase;
-    color: rgba(83, 76, 100, 1);
+    /* color: rgba(83, 76, 100, 1); */
     /* margin-top: 16px; */
     list-style: none;
     display: flex;
@@ -216,9 +225,6 @@ main section {
     max-width: 720px;
     /* width: 720px; */
 }
-.img-content img {
-    width: 100%;
-}
 /* main section styles */
 /* gamer section styles */
 .gamer {
@@ -243,10 +249,10 @@ main section {
 .gamer .button {
     margin-bottom: 24px;
 }
-.sub-description, .sub-title {
+/* .sub-description, .sub-title {
     letter-spacing: 0%;
     color: rgba(83, 76, 100, 1);
-}
+} */
 .sub-description {
     font-size: 24px;
     line-height: 45px;
@@ -276,19 +282,42 @@ main section {
 }
 .video-cards-container {
     border: 2px dashed darkseagreen;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
 }
 .video-card {
     border: 2px dashed grey;
+    max-width: 603px;
 }
-.card-img {
-
+.video-card .img-content {
+    position: relative;
+    margin-bottom: 24px;
+    /* max-width: 603px; */
 }
 .watch-now {
     border: 2px solid steelblue;
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    color: rgba(255, 66, 165, 1);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 100%;
+    /* letter-spacing: 0%; */
+    text-align: center;
 }
 .play {
-
+    /* width: 48px;
+    height: 48px; */
+    font-size: 48px;
+    color: #FFFFFF;
 }
-.card-description {
-
+.watch-now p {
+    margin: 16px auto 0;
+}
+.video-card .description {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: auto;
 }
