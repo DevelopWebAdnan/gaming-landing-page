@@ -334,7 +334,7 @@ main section {
 
 /* play-instantly section styles */
 .play-instantly {
-    border: 3px dashed #FF42A5;
+    /* border: 3px dashed #FF42A5; */
     display: flex;
     gap: 265px;
     align-items: center;
@@ -347,7 +347,7 @@ main section {
 } */
 /* .play-instantly .text-content .title-content { */
 .play-instantly .title-content {
-    border: 2px dashed darkseagreen;
+    /* border: 2px dashed darkseagreen; */
     text-align: right;
     width: 25%;
 }
@@ -358,7 +358,7 @@ main section {
     margin-bottom: auto;
 }
 .play-instantly .img-content {
-    border: 2px dashed grey;
+    /* border: 2px dashed grey; */
     position: relative;
     width: 50%;
 }
@@ -371,7 +371,7 @@ main section {
 
 /* games online section styles */
 .games-online {
-    border: 3px dashed #FF42A5;
+    /* border: 3px dashed #FF42A5; */
     display: flex;
     gap: 249px;
     align-items: center;
@@ -379,7 +379,7 @@ main section {
     margin-bottom: 243px;
 }
 .games-online .img-content {
-    border: 2px dashed grey;
+    /* border: 2px dashed grey; */
     position: relative;
     width: 50%;
 }
@@ -390,7 +390,7 @@ main section {
     right: -136px;
 }
 .games-online .title-content {
-    border: 2px dashed darkseagreen;
+    /* border: 2px dashed darkseagreen; */
     /* text-align: right; */
     width: 35%;
 }
@@ -399,4 +399,50 @@ main section {
 }
 .games-online .title-content .description {
     margin-bottom: auto;
+}
+
+/* careers section styles */
+.careers {
+    border: 3px dashed #FF42A5;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(255, 66, 165, 1);
+    align-items: center;
+    gap: 120px;
+}
+.careers .text-content {
+    border: 2px dashed darkseagreen;
+    width: 50%;
+    color: rgba(255, 255, 255, 1);
+    max-width: 608px;
+}
+.careers .text-content .title {
+    background-image: none;
+    color: rgba(255, 255, 255, 1);
+    line-height: 60px;
+}
+.team {
+    border: 2px solid lightcoral;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 40px;
+    margin-bottom: 40px;
+}
+.row {
+    border: 1px solid steelblue;
+    display: flex;
+    justify-content: space-between;
+}
+.row p {
+    margin: 0;
+}
+.careers .button {
+    background-color: rgba(255, 255, 255, 1);
+    /* color: transparent; */
+    color: rgba(255, 66, 165, 1);
+}
+.careers .img-content {
+    border: 2px dashed grey;
+    width: 50%;
+    /* height: 821px; */
 }
