@@ -26,6 +26,7 @@ main section {
     color: transparent;
     margin-bottom: 24px;
     font-size: 48px;
+    margin-top: 0;
 }
 .sub-title {
     margin: 0;
@@ -51,6 +52,9 @@ main section {
 }
 .img-content img {
     width: 100%;
+}
+.title-content .title span {
+    color: rgba(11, 2, 35, 1);
 }
 
 /* header styles */
@@ -163,11 +167,8 @@ main section {
     line-height: 100%;
     /* letter-spacing: 0%; */
     /* text-align: center; */
-    background-image: linear-gradient(rgba(249, 72, 178, 1), rgba(135, 88, 241, 1));
     text-transform: uppercase;
     text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
-    background-clip: text;
-    color: transparent;
     margin-top: 4px;
 }
 .banner .overlay {
@@ -264,30 +265,28 @@ main section {
     line-height: 45px;
 }
 /* funny videos section */
-.funny-videos {
-    border: 3px dashed #FF42A5;    
-}
-.title-content {
-    border: 2px dashed darksalmon;
+/* .funny-videos {border: 3px dashed #FF42A5;} */
+.funny-videos .title-content {
+    /* border: 2px dashed darksalmon; */
     text-align: center;
 }
-.title-content .title {
+.funny-videos .title-content .title {
     margin-bottom: 16px;
 }
-.title-content .title span {
+/* .title-content .title span {
     color: rgba(11, 2, 35, 1);
-}
-.title-content .description {
+} */
+.funny-videos .title-content .description {
     margin-bottom: 48px;
 }
 .video-cards-container {
-    border: 2px dashed darkseagreen;
+    /* border: 2px dashed darkseagreen; */
     display: flex;
     gap: 24px;
     flex-wrap: wrap;
 }
 .video-card {
-    border: 2px dashed grey;
+    /* border: 2px dashed grey; */
     max-width: 603px;
 }
 .video-card .img-content {
@@ -295,8 +294,11 @@ main section {
     margin-bottom: 24px;
     /* max-width: 603px; */
 }
+.video-card .img-content img {
+    border-radius: 16px;
+}
 .watch-now {
-    border: 2px solid steelblue;
+    /* border: 2px solid steelblue; */
     position: absolute;
     top: 40%;
     left: 40%;
@@ -306,6 +308,14 @@ main section {
     line-height: 100%;
     /* letter-spacing: 0%; */
     text-align: center;
+    display: none;
+}
+.video-card .img-content img:hover+.watch-now {
+    display: block;
+}
+.video-card .img-content img:hover {
+    filter: brightness(40%);
+    outline: 4px solid rgba(255, 66, 165, 1);
 }
 .play {
     /* width: 48px;
@@ -319,5 +329,74 @@ main section {
 .video-card .description {
     font-size: 20px;
     font-weight: 500;
+    margin-bottom: auto;
+}
+
+/* play-instantly section styles */
+.play-instantly {
+    border: 3px dashed #FF42A5;
+    display: flex;
+    gap: 265px;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 195px;
+}
+/* .play-instantly .text-content {
+    border: 2px dashed darksalmon;
+    text-align: right;
+} */
+/* .play-instantly .text-content .title-content { */
+.play-instantly .title-content {
+    border: 2px dashed darkseagreen;
+    text-align: right;
+    width: 25%;
+}
+.play-instantly .title-content .title {
+    line-height: 60px;    
+}
+.play-instantly .title-content .description {
+    margin-bottom: auto;
+}
+.play-instantly .img-content {
+    border: 2px dashed grey;
+    position: relative;
+    width: 50%;
+}
+.play-instantly .img-content .cat-animated {
+    position: absolute;
+    width: 319px;
+    bottom: -75px;
+    left: -145px;
+}
+
+/* games online section styles */
+.games-online {
+    border: 3px dashed #FF42A5;
+    display: flex;
+    gap: 249px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 243px;
+}
+.games-online .img-content {
+    border: 2px dashed grey;
+    position: relative;
+    width: 50%;
+}
+.games-online .img-content .girl-tiger {
+    position: absolute;
+    width: 318px;
+    bottom: -123px;
+    right: -136px;
+}
+.games-online .title-content {
+    border: 2px dashed darkseagreen;
+    /* text-align: right; */
+    width: 35%;
+}
+.games-online .title-content .title {
+    line-height: 60px;    
+}
+.games-online .title-content .description {
     margin-bottom: auto;
 }

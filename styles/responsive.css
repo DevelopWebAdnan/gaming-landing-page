@@ -60,6 +60,7 @@
 .gamer .button {
     margin-bottom: 60px;
 }
+
 .title-content .description {
     margin-bottom: 81px;
 }
@@ -77,4 +78,50 @@
 /* .video-card .img-content {
     max-width: 603px;
 } */
+
+ .play-instantly {
+    /* border: 3px dashed #FF42A5;
+    display: flex; */
+    gap: 120px;
+    /* align-items: center;
+    justify-content: flex-end; */
+    flex-direction: column;
+}
+.play-instantly .title-content {
+    /* border: 2px dashed darkseagreen; */
+    text-align: center;
+    width: 50%;
+}
+.play-instantly .title-content .title {
+    /* line-height: 60px;   */
+    margin-bottom: 81px;
+}
+.play-instantly .img-content {
+    /* border: 2px dashed grey;
+    position: relative; */
+    width: 60%;
+}
+
+.games-online {
+    /* border: 3px dashed #FF42A5;
+    display: flex; */
+    gap: 100px;
+    /* align-items: center;
+    justify-content: flex-end; */
+    flex-direction: column-reverse;
+}
+.games-online .img-content {
+    /* border: 2px dashed grey;
+    position: relative; */
+    width: 65%;
+}
+.games-online .title-content {
+    /* border: 2px dashed darkseagreen; */
+    text-align: center;
+    width: 40%;
+}
+.games-online .title-content .title {
+    /* line-height: 60px; */
+    margin-bottom: 81px;
+}
 }
