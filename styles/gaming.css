@@ -283,7 +283,7 @@ main section {
     /* border: 2px dashed darkseagreen; */
     display: flex;
     gap: 24px;
-    flex-wrap: wrap;
+    /* flex-wrap: wrap; */
 }
 .video-card {
     /* border: 2px dashed grey; */
@@ -300,8 +300,8 @@ main section {
 .watch-now {
     /* border: 2px solid steelblue; */
     position: absolute;
-    top: 40%;
-    left: 40%;
+    top: 39%;
+    left: 35%;
     color: rgba(255, 66, 165, 1);
     font-size: 20px;
     font-weight: 600;
@@ -318,8 +318,6 @@ main section {
     outline: 4px solid rgba(255, 66, 165, 1);
 }
 .play {
-    /* width: 48px;
-    height: 48px; */
     font-size: 48px;
     color: #FFFFFF;
 }
@@ -364,9 +362,12 @@ main section {
 }
 .play-instantly .img-content .cat-animated {
     position: absolute;
-    width: 319px;
+    /* width: 319px;
     bottom: -75px;
-    left: -145px;
+    left: -145px; */
+    width: 50%;
+    bottom: -12%;
+    left: -22%;
 }
 
 /* games online section styles */
@@ -385,9 +386,12 @@ main section {
 }
 .games-online .img-content .girl-tiger {
     position: absolute;
-    width: 318px;
+    /* width: 318px;
     bottom: -123px;
-    right: -136px;
+    right: -136px; */
+    width: 45%;
+    bottom: -19%;
+    right: -19%;
 }
 .games-online .title-content {
     /* border: 2px dashed darkseagreen; */
@@ -409,12 +413,13 @@ main section {
     background-color: rgba(255, 66, 165, 1);
     align-items: center;
     gap: 120px;
+    /* padding: 0 20px; */
 }
 .careers .text-content {
     /* border: 2px dashed darkseagreen; */
     width: 50%;
     color: rgba(255, 255, 255, 1);
-    max-width: 608px;
+    max-width: 680px;
 }
 .careers .text-content .title {
     background-image: none;
@@ -442,7 +447,7 @@ main section {
     color: rgba(255, 66, 165, 1);
 }
 .careers .img-content {
-    border: 2px dashed grey;
+    /* border: 2px dashed grey; */
     width: 50%;
     /* height: 821px; */
 }
@@ -456,6 +461,7 @@ main section {
     display: flex;
     flex-wrap: wrap;
     gap: 27px;
+    justify-content: center;
 }
 .game {
     border: 2px solid lightcoral;

@@ -1,5 +1,5 @@
 /* @media screen and (max-width: 576px) { */
-@media screen and (max-width: 1211px) {
+@media screen and (max-width: 1111px) {
     .navbar {
     /* display: flex;
     justify-content: space-between;
@@ -90,7 +90,9 @@
 .play-instantly .title-content {
     /* border: 2px dashed darkseagreen; */
     text-align: center;
-    width: 50%;
+    /* width: 43%; */
+    width: 100%;
+    max-width: 470px;
 }
 .play-instantly .title-content .title {
     /* line-height: 60px;   */
@@ -99,7 +101,10 @@
 .play-instantly .img-content {
     /* border: 2px dashed grey;
     position: relative; */
-    width: 60%;
+    /* width: calc(100% - 275px); */
+    width: 70%;
+    /* max-width: calc(780px - 145px); */
+    max-width: 635px;
 }
 
 .games-online {
@@ -113,12 +118,17 @@
 .games-online .img-content {
     /* border: 2px dashed grey;
     position: relative; */
-    width: 65%;
+    /* width: 65%; */
+    width: 70%;
+    max-width: 711px;
+    /* max-width: 635px; */
 }
 .games-online .title-content {
     /* border: 2px dashed darkseagreen; */
     text-align: center;
-    width: 40%;
+    /* width: 43%; */
+    width: 100%;
+    max-width: 470px;
 }
 .games-online .title-content .title {
     /* line-height: 60px; */
