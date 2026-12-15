@@ -1,58 +1,34 @@
 /* @media screen and (max-width: 576px) { */
 @media screen and (max-width: 1111px) {
     .navbar {
-    /* display: flex;
-    justify-content: space-between;
-    align-items: center; */
     box-shadow: none;
     flex-direction: column;
     margin-bottom: 50px;
 }
 .nav-list ul {
-    /* display: flex;
-    gap: 32px;
-    align-items: center; */
     flex-direction: column;
-    /* justify-content: center; */
 }
 .banner {
-    /* display: flex;
-    background-image: url('../resources/Group 14.png'); */
-    /* background-repeat: no-repeat; */
     gap: 24px;
-    /* align-items: center;
-    justify-content: space-between; */
     flex-direction: column-reverse;
 }
 .text-content-wrapper {
-    /* border: 3px dashed springgreen; */
     width: 100%;
-    /* background-image: url('../resources/Group 14.png');
-    display: flex;
-    justify-content: center;
-    align-items: center; */
 }
 .banner .img-content {
-    /* border: 2px dashed darksalmon; */
     width: 100%;
     max-width: 711px;
     margin: 0 auto;
 }
 .gamer {
-    /* border: 3px dashed #FF42A5;
-    display: flex; */
     gap: 61px;
-    /* align-items: center;
-    justify-content: space-between; */
     flex-direction: column;
 }
 .gamer .img-content {
-    /* border: 2px dashed darksalmon; */
     width: 100%;
     max-width: 868px;
 }
 .gamer .text-content {
-    /* border: 2px dashed grey; */
     text-align: center;
     width: 100%;
     max-width: 520px;
@@ -65,96 +41,54 @@
     margin-bottom: 81px;
 }
 .video-cards-container {
-    /* border: 2px dashed darkseagreen;
-    display: flex;
-    gap: 24px; */
     flex-direction: column;
     align-items: center;
 }
-/* .video-card {
-    border: 2px dashed grey;
-    max-width: 603px;
-} */
-/* .video-card .img-content {
-    max-width: 603px;
-} */
 
  .play-instantly {
-    /* border: 3px dashed #FF42A5;
-    display: flex; */
     gap: 120px;
-    /* align-items: center;
-    justify-content: flex-end; */
     flex-direction: column;
 }
 .play-instantly .title-content {
-    /* border: 2px dashed darkseagreen; */
     text-align: center;
-    /* width: 43%; */
     width: 100%;
     max-width: 470px;
 }
 .play-instantly .title-content .title {
-    /* line-height: 60px;   */
     margin-bottom: 81px;
 }
 .play-instantly .img-content {
-    /* border: 2px dashed grey;
-    position: relative; */
-    /* width: calc(100% - 275px); */
     width: 70%;
-    /* max-width: calc(780px - 145px); */
     max-width: 635px;
 }
 
 .games-online {
-    /* border: 3px dashed #FF42A5;
-    display: flex; */
     gap: 100px;
-    /* align-items: center;
-    justify-content: flex-end; */
     flex-direction: column-reverse;
 }
 .games-online .img-content {
-    /* border: 2px dashed grey;
-    position: relative; */
-    /* width: 65%; */
     width: 70%;
     max-width: 711px;
-    /* max-width: 635px; */
 }
 .games-online .title-content {
-    /* border: 2px dashed darkseagreen; */
     text-align: center;
-    /* width: 43%; */
     width: 100%;
     max-width: 470px;
 }
 .games-online .title-content .title {
-    /* line-height: 60px; */
     margin-bottom: 81px;
 }
 
 .careers {
-    /* border: 3px dashed #FF42A5;
-    display: flex;
-    justify-content: space-between;
-    background-color: rgba(255, 66, 165, 1);
-    align-items: center;
-    gap: 120px; */
     flex-direction: column;
     padding: 150px 20px;
 }
 .careers .text-content {
-    /* border: 2px dashed darkseagreen; */
     width: 100%;
-    /* color: rgba(255, 255, 255, 1); */
     max-width: 806px;
 }
 .careers .img-content {
-    /* border: 2px dashed grey; */
     width: 100%;
-    /* height: 821px; */
     max-width: 1013px;
 }
 }
